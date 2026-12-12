@@ -1,16 +1,22 @@
-## Hi there 👋
+Hi, I’m Mariam 👋
 
-<!--
-**mariam-engineer/Mariam-engineer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Student
 
-Here are some ideas to get you started:
+💻 Currently Learning:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* C++
+* Object-Oriented Programming (OOP)
+* Data Structures
+* Algorithms
+
+🌱 Improving my problem-solving skills and programming fundamentals.
+
+🚀 Interested in Software Development and building real-world projects.
+
+My Goal
+
+To become a skilled developer through continuous learning and practical experience.
+
+⸻
+
+Learning, Building & Growing.
